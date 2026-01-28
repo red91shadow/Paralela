@@ -1,0 +1,12 @@
+C:\oneAPI\setvars.bat
+C:\oneAPI\setvars.bat
+
+cd C:\tools\05_fractal_mpi\build\Debug
+
+mpiexec -n 4 fractal.exe
+
+
+set "VS2022INSTALLDIR=C:\Program Files\Microsoft Visual Studio\18\Community"
+$env:VS2022INSTALLDIR = "C:\Program Files\Microsoft Visual Studio\18\Community"
+
+
